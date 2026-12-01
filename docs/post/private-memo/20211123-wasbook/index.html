@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html class="no-js" lang="en">
+<html class="no-js" lang="ja">
 
 <head><script src="/shit-blog/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=shit-blog/livereload" data-no-instant defer></script>
   <meta charset="UTF-8">
@@ -10,26 +10,26 @@
   <meta name="description"
     content="">
   <meta property="og:url" content="http://localhost:1313/shit-blog/post/private-memo/20211123-wasbook/">
-  <meta property="og:site_name" content="グリのクソブログ">
-  <meta property="og:title" content="『体系的に学ぶ 安全なWebアプリケーションの作り方 第2版』個人メモ">
-  <meta property="og:description" content="セキュリティなんも知らんので購入。">
-  <meta property="og:locale" content="ja">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="post">
-    <meta property="article:published_time" content="2021-11-23T18:53:50+09:00">
-    <meta property="article:modified_time" content="2021-11-23T18:53:50+09:00">
+	<meta property="og:site_name" content="グリのクソブログ">
+	<meta property="og:title" content="『体系的に学ぶ 安全なWebアプリケーションの作り方 第2版』個人メモ">
+	<meta property="og:description" content="セキュリティなんも知らんので購入。">
+	<meta property="og:locale" content="ja">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="post">
+		<meta property="article:published_time" content="2021-11-23T18:53:50+09:00">
+		<meta property="article:modified_time" content="2021-11-23T18:53:50+09:00">
 
   
-  <meta itemprop="name" content="『体系的に学ぶ 安全なWebアプリケーションの作り方 第2版』個人メモ">
-  <meta itemprop="description" content="セキュリティなんも知らんので購入。">
-  <meta itemprop="datePublished" content="2021-11-23T18:53:50+09:00">
-  <meta itemprop="dateModified" content="2021-11-23T18:53:50+09:00">
-  <meta itemprop="wordCount" content="2183">
-  <meta itemprop="keywords" content="2021-11,書物,情報セキュリティ,個人メモ">
+	<meta itemprop="name" content="『体系的に学ぶ 安全なWebアプリケーションの作り方 第2版』個人メモ">
+	<meta itemprop="description" content="セキュリティなんも知らんので購入。">
+	<meta itemprop="datePublished" content="2021-11-23T18:53:50+09:00">
+	<meta itemprop="dateModified" content="2021-11-23T18:53:50+09:00">
+	<meta itemprop="wordCount" content="2183">
+	<meta itemprop="keywords" content="2021-11,書物,情報セキュリティ,個人メモ">
   
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="『体系的に学ぶ 安全なWebアプリケーションの作り方 第2版』個人メモ">
-  <meta name="twitter:description" content="セキュリティなんも知らんので購入。">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="『体系的に学ぶ 安全なWebアプリケーションの作り方 第2版』個人メモ">
+	<meta name="twitter:description" content="セキュリティなんも知らんので購入。">
 
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="dns-prefetch" href="//fonts.googleapis.com">
@@ -62,7 +62,7 @@
 		
 <nav class="menu">
 	<button class="menu__btn" aria-haspopup="true" aria-expanded="false" tabindex="0">
-		<span class="menu__btn-title" tabindex="-1">Menu</span>
+		<span class="menu__btn-title" tabindex="-1">メニュー</span>
 	</button>
 	<ul class="menu__list">
 		<li class="menu__item">
@@ -106,7 +106,7 @@
         </header>
         
 <div class="post__toc toc">
-	<div class="toc__title">Page content</div>
+	<div class="toc__title">目次</div>
 	<div class="toc__menu">
 		<nav id="TableOfContents">
   <ul>
@@ -1369,60 +1369,60 @@ HTTPにおいて特別な意味をもつ改行を仕込まれることで、被�
 </ul>
 <h5 id="クッキーとセッション変数の比較">クッキーとセッション変数の比較</h5>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left"></th>
-          <th style="text-align: left">クッキー</th>
-          <th style="text-align: left">セッション変数</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left">使いやすさ</td>
-          <td style="text-align: left">APIにより設定、取得</td>
-          <td style="text-align: left">変数とほぼ同じように使える</td>
-      </tr>
-      <tr>
-          <td style="text-align: left">配列やオブジェクトの格納</td>
-          <td style="text-align: left">アプリ側で文字列に変換する必要あり</td>
-          <td style="text-align: left">通常の変数同様に代入可能な場合が多い</td>
-      </tr>
-      <tr>
-          <td style="text-align: left">サイズの制限</td>
-          <td style="text-align: left">厳しい</td>
-          <td style="text-align: left">実用上は無限</td>
-      </tr>
-      <tr>
-          <td style="text-align: left">ユーザによる格納情報の直接参照</td>
-          <td style="text-align: left">容易</td>
-          <td style="text-align: left">不可能</td>
-      </tr>
-      <tr>
-          <td style="text-align: left">脆弱性などでクッキーが漏洩した際の情報漏洩しやすさ</td>
-          <td style="text-align: left">クッキーが漏洩するとデータも漏洩</td>
-          <td style="text-align: left">漏洩しにくさを制御可能</td>
-      </tr>
-      <tr>
-          <td style="text-align: left">ユーザによるデータ改変</td>
-          <td style="text-align: left">容易</td>
-          <td style="text-align: left">不可能</td>
-      </tr>
-      <tr>
-          <td style="text-align: left">第三者によるデータ改変</td>
-          <td style="text-align: left">XSSやHTTPヘッダ・インジェクションなどの脆弱性があれば可能</td>
-          <td style="text-align: left">クッキーを改変可能な脆弱性があってもセッション変数は改変不可能</td>
-      </tr>
-      <tr>
-          <td style="text-align: left">情報の寿命の制限</td>
-          <td style="text-align: left">容易</td>
-          <td style="text-align: left">セッション限り</td>
-      </tr>
-      <tr>
-          <td style="text-align: left">異なるサーバとの情報共有</td>
-          <td style="text-align: left">ドメインが同じなら可能</td>
-          <td style="text-align: left">基本的には不可能</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th style="text-align: left"></th>
+					<th style="text-align: left">クッキー</th>
+					<th style="text-align: left">セッション変数</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left">使いやすさ</td>
+					<td style="text-align: left">APIにより設定、取得</td>
+					<td style="text-align: left">変数とほぼ同じように使える</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">配列やオブジェクトの格納</td>
+					<td style="text-align: left">アプリ側で文字列に変換する必要あり</td>
+					<td style="text-align: left">通常の変数同様に代入可能な場合が多い</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">サイズの制限</td>
+					<td style="text-align: left">厳しい</td>
+					<td style="text-align: left">実用上は無限</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">ユーザによる格納情報の直接参照</td>
+					<td style="text-align: left">容易</td>
+					<td style="text-align: left">不可能</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">脆弱性などでクッキーが漏洩した際の情報漏洩しやすさ</td>
+					<td style="text-align: left">クッキーが漏洩するとデータも漏洩</td>
+					<td style="text-align: left">漏洩しにくさを制御可能</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">ユーザによるデータ改変</td>
+					<td style="text-align: left">容易</td>
+					<td style="text-align: left">不可能</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">第三者によるデータ改変</td>
+					<td style="text-align: left">XSSやHTTPヘッダ・インジェクションなどの脆弱性があれば可能</td>
+					<td style="text-align: left">クッキーを改変可能な脆弱性があってもセッション変数は改変不可能</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">情報の寿命の制限</td>
+					<td style="text-align: left">容易</td>
+					<td style="text-align: left">セッション限り</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">異なるサーバとの情報共有</td>
+					<td style="text-align: left">ドメインが同じなら可能</td>
+					<td style="text-align: left">基本的には不可能</td>
+			</tr>
+	</tbody>
 </table>
 <h4 id="クッキーのセキュア属性不備">クッキーのセキュア属性不備</h4>
 <ul>
@@ -3093,34 +3093,34 @@ XMLデータを外部から受け取るプログラムは、外部実体参照�
 <li>
 <p>適切なサーバ基盤を選定する</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">セキュリティ施策</th>
-          <th style="text-align: left">Iaas / VPS / 専用サーバ</th>
-          <th style="text-align: left">Paas / レンタルサーバ</th>
-          <th style="text-align: left">Saas</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left">プラットフォームのパッチ適用</td>
-          <td style="text-align: left">利用者</td>
-          <td style="text-align: left">事業者</td>
-          <td style="text-align: left">事業者</td>
-      </tr>
-      <tr>
-          <td style="text-align: left">アプリケーションの脆弱性対処</td>
-          <td style="text-align: left">利用者</td>
-          <td style="text-align: left">利用者</td>
-          <td style="text-align: left">事業者</td>
-      </tr>
-      <tr>
-          <td style="text-align: left">パスワード管理</td>
-          <td style="text-align: left">利用者</td>
-          <td style="text-align: left">利用者</td>
-          <td style="text-align: left">利用者</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th style="text-align: left">セキュリティ施策</th>
+					<th style="text-align: left">Iaas / VPS / 専用サーバ</th>
+					<th style="text-align: left">Paas / レンタルサーバ</th>
+					<th style="text-align: left">Saas</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left">プラットフォームのパッチ適用</td>
+					<td style="text-align: left">利用者</td>
+					<td style="text-align: left">事業者</td>
+					<td style="text-align: left">事業者</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">アプリケーションの脆弱性対処</td>
+					<td style="text-align: left">利用者</td>
+					<td style="text-align: left">利用者</td>
+					<td style="text-align: left">事業者</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">パスワード管理</td>
+					<td style="text-align: left">利用者</td>
+					<td style="text-align: left">利用者</td>
+					<td style="text-align: left">利用者</td>
+			</tr>
+	</tbody>
 </table>
 </li>
 <li>
@@ -3430,13 +3430,13 @@ XMLデータを外部から受け取るプログラムは、外部実体参照�
 <nav class="pager flex">
 	<div class="pager__item pager__item--prev">
 		<a class="pager__link" href="http://localhost:1313/shit-blog/post/2021/11/23-infra-engineer-text2/" rel="prev">
-			<span class="pager__subtitle">«&thinsp;Previous</span>
+			<span class="pager__subtitle">«&thinsp;前の投稿</span>
 			<p class="pager__title">『インフラエンジニアの教科書2』読んだ</p>
 		</a>
 	</div>
 	<div class="pager__item pager__item--next">
 		<a class="pager__link" href="http://localhost:1313/shit-blog/post/2021/12/05-wasbook/" rel="next">
-			<span class="pager__subtitle">Next&thinsp;»</span>
+			<span class="pager__subtitle">次の投稿&thinsp;»</span>
 			<p class="pager__title">『体系的に学ぶ 安全なWebアプリケーションの作り方 第2版』読んだ</p>
 		</a>
 	</div>
@@ -3451,19 +3451,19 @@ XMLデータを外部から受け取るプログラムは、外部実体参照�
       </div>
       <aside class="sidebar">
 <div class="widget-recent widget">
-	<h4 class="widget__title">Recent Posts</h4>
+	<h4 class="widget__title">最近の投稿</h4>
 	<div class="widget__content">
 		<ul class="widget__list">
-			<li class="widget__item"><a class="widget__link" href="http://localhost:1313/shit-blog/post/2026/09/23/recently-game/">最近プレイしたゲーム：Elin、Ruina、ウイポ、ほの暮らしの庭</a></li>
+			<li class="widget__item"><a class="widget__link" href="http://localhost:1313/shit-blog/post/2026/12/01/meaning-of-life/">『仕事なんか生きがいにするな』読んだ</a></li>
+			<li class="widget__item"><a class="widget__link" href="http://localhost:1313/shit-blog/post/2026/11/21/correction/">『訂正する力』読んだ</a></li>
+			<li class="widget__item"><a class="widget__link" href="http://localhost:1313/shit-blog/post/2026/09/23/recently-game/">最近プレイしたゲーム：Ruina、Elin、ウイポ、ほの暮しの庭</a></li>
 			<li class="widget__item"><a class="widget__link" href="http://localhost:1313/shit-blog/post/2026/08/11/move-to-sapporo/">八王子から試される大地に引っ越した</a></li>
 			<li class="widget__item"><a class="widget__link" href="http://localhost:1313/shit-blog/post/2026/03/31/cant-read-books/">『本を読めなくなった人たち』読んだ</a></li>
-			<li class="widget__item"><a class="widget__link" href="http://localhost:1313/shit-blog/post/2026/03/29/workout/">ジムに行き始めて約5ヶ月</a></li>
-			<li class="widget__item"><a class="widget__link" href="http://localhost:1313/shit-blog/post/2025/06/29/philosophy-east/">『史上最強の哲学入門　東洋の哲人たち』読んだ</a></li>
 		</ul>
 	</div>
 </div>
 <div class="widget-categories widget">
-	<h4 class="widget__title">Categories</h4>
+	<h4 class="widget__title">カテゴリー</h4>
 	<div class="widget__content">
 		<ul class="widget__list">
 			<li class="widget__item">
@@ -3568,7 +3568,7 @@ XMLデータを外部から受け取るプログラムは、外部実体参照�
 				</li>
 			<li class="widget__item">
 				<a class="widget__link" href="http://localhost:1313/shit-blog/categories/%E6%80%9D%E6%83%B3/">思想</a>&nbsp;
-				<span class="widget__counter widget__counter--bubble">2</span>
+				<span class="widget__counter widget__counter--bubble">4</span>
 				</li>
 			<li class="widget__item">
 				<a class="widget__link" href="http://localhost:1313/shit-blog/categories/%E6%83%85%E5%A0%B1%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3/">情報セキュリティ</a>&nbsp;
@@ -3584,7 +3584,7 @@ XMLデータを外部から受け取るプログラムは、外部実体参照�
 				</li>
 			<li class="widget__item">
 				<a class="widget__link" href="http://localhost:1313/shit-blog/categories/%E6%9B%B8%E7%89%A9/">書物</a>&nbsp;
-				<span class="widget__counter widget__counter--bubble">40</span>
+				<span class="widget__counter widget__counter--bubble">42</span>
 				</li>
 			<li class="widget__item">
 				<a class="widget__link" href="http://localhost:1313/shit-blog/categories/%E6%9D%B1%E6%96%B9/">東方</a>&nbsp;
@@ -3613,6 +3613,10 @@ XMLデータを外部から受け取るプログラムは、外部実体参照�
     <h4 class="widget__title">ARCHIVES</h4>
     <div class="widget__content">
         <ul>
+            
+            <li><a href="http://localhost:1313/shit-blog/archives/2026-12">2026-12 (1)</a></li>
+            
+            <li><a href="http://localhost:1313/shit-blog/archives/2026-11">2026-11 (1)</a></li>
             
             <li><a href="http://localhost:1313/shit-blog/archives/2026-09">2026-09 (1)</a></li>
             
@@ -3733,7 +3737,7 @@ XMLデータを外部から受け取るプログラムは、外部実体参照�
 </div>
 
 <div class="widget-social widget">
-	<h4 class="widget-social__title widget__title">Social</h4>
+	<h4 class="widget-social__title widget__title">ソーシャル</h4>
 	<div class="widget-social__content widget__content">
 		<div class="widget-social__item widget__item">
 			<a class="widget-social__link widget__link btn" title="GitHub" rel="noopener noreferrer" href="https://github.com/guricerin" target="_blank">
@@ -3753,7 +3757,7 @@ XMLデータを外部から受け取るプログラムは、外部実体参照�
 		
 		<div class="footer__copyright">
 			&copy; 2026 guricerin.
-			<span class="footer__copyright-credits">Generated with <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank">Hugo</a> and <a href="https://github.com/Vimux/Mainroad/" rel="nofollow noopener" target="_blank">Mainroad</a> theme.</span>
+			<span class="footer__copyright-credits">このサイトは <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank">Hugo</a> と <a href="https://github.com/Vimux/Mainroad/" rel="nofollow noopener" target="_blank">Mainroad</a> テーマで生成されています。</span>
 		</div>
 	</div>
 </footer>
